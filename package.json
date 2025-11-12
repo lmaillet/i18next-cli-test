@@ -1,0 +1,19 @@
+{
+  "name": "i18n-cli-test",
+  "version": "0.0.1",
+  "description": "Testing i18next-cli",
+  "license": "UNLICENSED",
+  "type": "module",
+  "scripts": {
+    "extract-i18n": "pnpm exec i18next-cli extract"
+  },
+  "dependencies": {
+    "i18next": "^24.2.3",
+    "react-i18next": "^15.7.4"
+  },
+  "devDependencies": {
+    "i18next-cli": "^1.23.2",
+    "react": "^18.3.1",
+    "typescript": "^5.9.3"
+  }
+}
