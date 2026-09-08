@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:TalendProperties="http://www.talend.org/properties">
+  <TalendProperties:Project xmi:id="__OQL0arMEfGWBOO5Zats0A" label="i18-next-cli" language="java" technicalLabel="I18_NEXT_CLI" author="__OQy4KrMEfGWBOO5Zats0A" productVersion="Talend Data Fabric-8.0.1.20260820_0911-patch" url="{&quot;commitLogPattern&quot;:&quot;{0}&quot;,&quot;location&quot;:&quot;https://github.com/lmaillet/i18next-cli-test&quot;,&quot;settings&quot;:&quot;000&quot;,&quot;storage&quot;:&quot;git&quot;}" type="DQ" itemsRelationVersion="1.3" bigData="false">
+    <migrationTask xmi:id="__PSGkKrMEfGWBOO5Zats0A" id="org.talend.repository.model.migration.CheckProductVersionMigrationTask" breaks="7.1.0" version="7.1.1"/>
+  </TalendProperties:Project>
+  <TalendProperties:User xmi:id="__OQy4KrMEfGWBOO5Zats0A" login="laurent@esb.talend.com" firstName="Laurent" lastName="Maillet" type="DQ"/>
+</xmi:XMI>
